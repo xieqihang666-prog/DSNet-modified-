@@ -1,0 +1,25 @@
+{
+    "best_score": 0.880373442150916,
+    "best_params": {
+        "batch_size": 8,
+        "learning_rate": 0.00991707614743448,
+        "weight_decay": 2.426678614380387e-05,
+        "min_lr": 1.3258340617348705e-07,
+        "loss_dice_weight": 1.5487153836865715,
+        "loss_topo_weight": 0.996415290425092,
+        "loss_dir_weight": 0.6679759091850683,
+        "loss_direction": "horizontal",
+        "aug_hflip_p": 0.2428398705281215,
+        "aug_vflip_p": 0.18112660139160278,
+        "aug_rotate_limit": 20,
+        "aug_rotate_p": 0.2378255037836254,
+        "aug_brightness_limit": 0.1471854635567187,
+        "aug_contrast_limit": 0.21423202549230203,
+        "aug_bc_p": 0.13545966052583758,
+        "aug_noise_var_max": 20,
+        "aug_noise_p": 0.26031432340489824
+    },
+    "n_trials": 50,
+    "study_name": "unext_stripe_20251221_224545",
+    "timestamp": "2025-12-21 23:33:34"
+}

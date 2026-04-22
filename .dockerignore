@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+data/
+checkpoints/
+logs/
+results/
+visualizations/
+ablation_results/
+bayesian_results/
+tuning_results/
+.git/

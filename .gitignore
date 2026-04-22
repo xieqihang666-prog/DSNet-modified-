@@ -1,0 +1,11 @@
+checkpoints/
+ablation_results/
+tuning_results/
+backbone_weights/
+results/
+data/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
